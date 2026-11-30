@@ -25,6 +25,8 @@ export default defineConfig({
     rolldownOptions: {
       input: entries,
       checks: { moduleLevelDirective: false },
+      // Skip unused re-exports of side effect free barrel files. Parcel and Rspack do this by default.
+      experimental: { lazyBarrel: true },
       output: { entryFileNames: '[name].js' },
     },
   },
