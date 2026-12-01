@@ -21,54 +21,54 @@
 <text class="secondary" x="24" y="58">25,398 modules · Lower is better</text>
 <text class="heading" x="24" y="98">Build time</text>
 <g>
-<title>parcel3: 417 ms ± 1 ms</title>
+<title>parcel3: 425 ms ± 2 ms</title>
 <text class="label" x="73" y="129" text-anchor="end">parcel3</text>
-<path class="bar" d="M83,117h172.33a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-172.33z"/>
-<text class="value" x="267.33" y="129">417 ms</text>
+<path class="bar" d="M83,117h186.14a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-186.14z"/>
+<text class="value" x="281.14" y="129">425 ms</text>
 </g>
 <g>
-<title>esbuild: 951 ms ± 3 ms</title>
+<title>esbuild: 956 ms ± 5 ms</title>
 <text class="label" x="73" y="155" text-anchor="end">esbuild</text>
-<path class="bar" d="M83,143h398.28a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-398.28z"/>
-<text class="value" x="493.28" y="155">951 ms</text>
+<path class="bar" d="M83,143h423.89a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-423.89z"/>
+<text class="value" x="518.89" y="155">956 ms</text>
 </g>
 <g>
-<title>rspack: 1.24 s ± 17 ms</title>
+<title>rspack: 1.24 s ± 12 ms</title>
 <text class="label" x="73" y="181" text-anchor="end">rspack</text>
-<path class="bar" d="M83,169h521.44a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-521.44z"/>
-<text class="value" x="616.44" y="181">1.24 s</text>
+<path class="bar" d="M83,169h550.68a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-550.68z"/>
+<text class="value" x="645.68" y="181">1.24 s</text>
 </g>
 <g>
-<title>vite: 1.33 s ± 5 ms</title>
+<title>vite: 1.26 s ± 4 ms</title>
 <text class="label" x="73" y="207" text-anchor="end">vite</text>
 <path class="bar" d="M83,195h559a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-559z"/>
-<text class="value" x="654" y="207">1.33 s</text>
+<text class="value" x="654" y="207">1.26 s</text>
 </g>
 <line class="axis" x1="83" y1="112" x2="83" y2="216"/>
 <text class="heading" x="24" y="256">Peak memory usage</text>
 <g>
-<title>parcel3: 747.15 MB</title>
+<title>parcel3: 744.57 MB</title>
 <text class="label" x="73" y="287" text-anchor="end">parcel3</text>
-<path class="bar" d="M83,275h160.91a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-160.91z"/>
-<text class="value" x="255.91" y="287">747.15 MB</text>
+<path class="bar" d="M83,275h186.82a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-186.82z"/>
+<text class="value" x="281.82" y="287">744.57 MB</text>
 </g>
 <g>
 <title>esbuild: 2.07 GB</title>
 <text class="label" x="73" y="313" text-anchor="end">esbuild</text>
-<path class="bar" d="M83,301h462.95a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-462.95z"/>
-<text class="value" x="557.95" y="313">2.07 GB</text>
+<path class="bar" d="M83,301h538a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-538z"/>
+<text class="value" x="633" y="313">2.07 GB</text>
 </g>
 <g>
 <title>rspack: 1.33 GB</title>
 <text class="label" x="73" y="339" text-anchor="end">rspack</text>
-<path class="bar" d="M83,327h295.76a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-295.76z"/>
-<text class="value" x="390.76" y="339">1.33 GB</text>
+<path class="bar" d="M83,327h345.18a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-345.18z"/>
+<text class="value" x="440.18" y="339">1.33 GB</text>
 </g>
 <g>
-<title>vite: 2.40 GB</title>
+<title>vite: 1.63 GB</title>
 <text class="label" x="73" y="365" text-anchor="end">vite</text>
-<path class="bar" d="M83,353h538a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-538z"/>
-<text class="value" x="633" y="365">2.40 GB</text>
+<path class="bar" d="M83,353h423.04a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-423.04z"/>
+<text class="value" x="518.04" y="365">1.63 GB</text>
 </g>
 <line class="axis" x1="83" y1="270" x2="83" y2="374"/>
 <text class="heading" x="24" y="414">Bundle size (brotli)</text>
@@ -91,10 +91,10 @@
 <text class="value" x="571.57" y="497">852.7 KB</text>
 </g>
 <g>
-<title>vite: 778.6 KB</title>
+<title>vite: 778.3 KB</title>
 <text class="label" x="73" y="523" text-anchor="end">vite</text>
-<path class="bar" d="M83,511h434.79a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-434.79z"/>
-<text class="value" x="529.79" y="523">778.6 KB</text>
+<path class="bar" d="M83,511h434.63a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-434.63z"/>
+<text class="value" x="529.63" y="523">778.3 KB</text>
 </g>
 <line class="axis" x1="83" y1="428" x2="83" y2="532"/>
 </svg>

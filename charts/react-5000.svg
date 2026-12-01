@@ -21,68 +21,68 @@
 <text class="secondary" x="24" y="58">9,013 modules · Lower is better</text>
 <text class="heading" x="24" y="98">Build time</text>
 <g>
-<title>parcel3: 176 ms ± 2 ms</title>
+<title>parcel3: 176 ms ± 1 ms</title>
 <text class="label" x="80" y="129" text-anchor="end">parcel3</text>
-<path class="bar" d="M90,117h175.92a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-175.92z"/>
-<text class="value" x="277.92" y="129">176 ms</text>
+<path class="bar" d="M90,117h174.25a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-174.25z"/>
+<text class="value" x="276.25" y="129">176 ms</text>
 </g>
 <g>
-<title>rolldown: 357 ms ± 2 ms</title>
+<title>rolldown: 342 ms ± 1 ms</title>
 <text class="label" x="80" y="155" text-anchor="end">rolldown</text>
-<path class="bar" d="M90,143h361.2a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-361.2z"/>
-<text class="value" x="463.2" y="155">357 ms</text>
+<path class="bar" d="M90,143h343.36a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-343.36z"/>
+<text class="value" x="445.36" y="155">342 ms</text>
 </g>
 <g>
-<title>esbuild: 481 ms ± 2 ms</title>
+<title>esbuild: 475 ms ± 2 ms</title>
 <text class="label" x="80" y="181" text-anchor="end">esbuild</text>
-<path class="bar" d="M90,169h488.01a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-488.01z"/>
-<text class="value" x="590.01" y="181">481 ms</text>
+<path class="bar" d="M90,169h478.2a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-478.2z"/>
+<text class="value" x="580.2" y="181">475 ms</text>
 </g>
 <g>
-<title>rspack: 543 ms ± 3 ms</title>
+<title>rspack: 547 ms ± 4 ms</title>
 <text class="label" x="80" y="207" text-anchor="end">rspack</text>
 <path class="bar" d="M90,195h552a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-552z"/>
-<text class="value" x="654" y="207">543 ms</text>
+<text class="value" x="654" y="207">547 ms</text>
 </g>
 <line class="axis" x1="90" y1="112" x2="90" y2="216"/>
 <text class="heading" x="24" y="256">Peak memory usage</text>
 <g>
-<title>parcel3: 217.23 MB</title>
+<title>parcel3: 215.74 MB</title>
 <text class="label" x="80" y="287" text-anchor="end">parcel3</text>
-<path class="bar" d="M90,275h156.61a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-156.61z"/>
-<text class="value" x="258.61" y="287">217.23 MB</text>
+<path class="bar" d="M90,275h192.25a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-192.25z"/>
+<text class="value" x="294.25" y="287">215.74 MB</text>
 </g>
 <g>
-<title>rolldown: 723.63 MB</title>
+<title>rolldown: 522.74 MB</title>
 <text class="label" x="80" y="313" text-anchor="end">rolldown</text>
-<path class="bar" d="M90,301h531a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-531z"/>
-<text class="value" x="633" y="313">723.63 MB</text>
+<path class="bar" d="M90,301h471.52a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-471.52z"/>
+<text class="value" x="573.52" y="313">522.74 MB</text>
 </g>
 <g>
-<title>esbuild: 588.94 MB</title>
+<title>esbuild: 588.12 MB</title>
 <text class="label" x="80" y="339" text-anchor="end">esbuild</text>
-<path class="bar" d="M90,327h431.42a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-431.42z"/>
-<text class="value" x="533.42" y="339">588.94 MB</text>
+<path class="bar" d="M90,327h531a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-531z"/>
+<text class="value" x="633" y="339">588.12 MB</text>
 </g>
 <g>
-<title>rspack: 476.30 MB</title>
+<title>rspack: 479.09 MB</title>
 <text class="label" x="80" y="365" text-anchor="end">rspack</text>
-<path class="bar" d="M90,353h348.14a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-348.14z"/>
-<text class="value" x="450.14" y="365">476.30 MB</text>
+<path class="bar" d="M90,353h431.82a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-431.82z"/>
+<text class="value" x="533.82" y="365">479.09 MB</text>
 </g>
 <line class="axis" x1="90" y1="270" x2="90" y2="374"/>
 <text class="heading" x="24" y="414">Bundle size (brotli)</text>
 <g>
-<title>parcel3: 348.0 KB</title>
+<title>parcel3: 348.2 KB</title>
 <text class="label" x="80" y="445" text-anchor="end">parcel3</text>
-<path class="bar" d="M90,433h415.56a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-415.56z"/>
-<text class="value" x="517.56" y="445">348.0 KB</text>
+<path class="bar" d="M90,433h415.82a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-415.82z"/>
+<text class="value" x="517.82" y="445">348.2 KB</text>
 </g>
 <g>
-<title>rolldown: 380.0 KB</title>
+<title>rolldown: 379.9 KB</title>
 <text class="label" x="80" y="471" text-anchor="end">rolldown</text>
-<path class="bar" d="M90,459h454.21a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-454.21z"/>
-<text class="value" x="556.21" y="471">380.0 KB</text>
+<path class="bar" d="M90,459h454.01a4,4 0 0 1 4,4v8a4,4 0 0 1 -4,4h-454.01z"/>
+<text class="value" x="556.01" y="471">379.9 KB</text>
 </g>
 <g>
 <title>esbuild: 449.5 KB</title>
